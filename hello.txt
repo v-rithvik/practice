@@ -1,1 +1,5 @@
 hi
+hiHP 1040 G3@DESKTOP-35Q7RI6 MINGW64 /c/FSD/hi (ri)  
+$ git commit -m "in ri"
+On branch ri
+nothing to commit, working tree clean
